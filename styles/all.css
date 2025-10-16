@@ -1,0 +1,49 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+:root{
+    --Branco: white;
+    --Amarelo: rgb(255, 174, 0);
+}
+
+Body{
+    background-color: white;
+}
+
+header a{
+    text-decoration: none;
+    color: var(--Branco);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header{
+    width: 100%;
+    padding: 40px 0px;
+    background-color: var(--Amarelo);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: var(--Branco);
+}
+
+nav, #logo img
+{
+    display: flex;
+    align-items: center;
+}
+
+nav, #LadoD{
+    padding: 10px;
+    align-items: center;
+    
+}
+
+
+
